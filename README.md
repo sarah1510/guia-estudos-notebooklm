@@ -1,25 +1,25 @@
 # Miniguia de Estudos com NotebookLM: Engenharia Social e Phishing #
 
-* # Contexto e Objetivos*
+# Contexto e Objetivos
 Este projeto foi desenvolvido como parte de um desafio prático da DIO (Bootcamp Riachuelo - Cibersegurança) com o objetivo de explorar o uso da Inteligência Artificial como ferramenta de aprendizagem ativa.
 
 O tema escolhido foi: *Engenharia Social (com foco em técnicas como phishing) com apoio de IA*
 
-* # Objetivos:*
+# Objetivos:
 - Compreender os conceitos fundamentais de engenharia social e phishing;
 - Identificar padrões e técnicas utilizadas em golpes digitais;
 - Utilizar IA como ferramenta de apoio na análise de mensagens suspeitas;  
 - Criar um “segundo cérebro” de estudos, organizando conhecimentos, exemplos e padrões de ataque para consultas futuras;  
 - Desenvolver a capacidade de reconhecer, evitar e mitigar tentativas de fraude digital. 
 
-* # Fontes:*
+# Fontes:
 As seguintes fontes foram utilizadas e carregadas no NotebookLM:
 1 - https://www.kaspersky.com.br/resource-center/threats/how-to-avoid-social-engineering-attacks
 2 - https://www.fortinet.com/br/resources/cyberglossary/social-engineering
 3 - https://www.ibm.com/br-pt/think/topics/social-engineering
 4 - https://www.checkpoint.com/pt/cyber-hub/threat-prevention/social-engineering-attacks/social-engineering-vs-phishing/
 
-* # Engenharia de Prompts:*
+# Engenharia de Prompts:
 CASO 1 
 Prompt: 
 "Por que a engenharia social ainda funciona?"
